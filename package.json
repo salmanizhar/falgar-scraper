@@ -1,0 +1,31 @@
+{
+  "name": "falgar-scraper",
+  "version": "1.0.0",
+  "description": "Production-ready web scraping system for vehicle wheel specifications from specialfalgar.se",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "scraping",
+    "scrapingbee",
+    "vehicle",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "csv-parser": "^3.2.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "fs-extra": "^11.2.0",
+    "googleapis": "^128.0.0",
+    "p-limit": "^5.0.0",
+    "puppeteer": "^24.35.0",
+    "xlsx": "^0.18.5"
+  }
+}
